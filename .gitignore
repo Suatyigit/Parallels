@@ -1,0 +1,46 @@
+# ==========================================
+# Parallels - Git Dışlama Kuralları
+# ==========================================
+
+# Derlenmiş ikili dosyalar ve çıktı klasörleri
+*.exe
+*.dll
+*.pdb
+*.mdb
+[Bb]in/
+[Oo]bj/
+[Bb]uild/
+[Dd]ist/
+[Oo]ut/
+
+# Parallels geçici indirme ve durum dosyaları
+*.parallels.part
+*.parallels.state
+*.part
+*.crdownload
+*.tmp
+*.temp
+*.log
+
+# Chrome eklenti paketleme anahtarları ve arşivler
+*.pem
+*.crx
+*.zip
+
+# IDE ve editör geçici dosyaları
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# İşletim sistemi ve gizli ortam dosyaları
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+.DS_Store
+.env
+.env.*
+secrets.*

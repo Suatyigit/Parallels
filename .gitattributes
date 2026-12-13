@@ -1,0 +1,9 @@
+# Satır sonu standartları
+* text=auto
+*.cs text eol=crlf
+*.bat text eol=crlf
+*.txt text eol=crlf
+*.js text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+*.md text eol=lf

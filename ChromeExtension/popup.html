@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      margin: 0;
+      padding: 14px;
+      width: 280px;
+      background: #0F172A;
+      color: #F8FAFC;
+      font-family: "Segoe UI", system-ui, sans-serif;
+    }
+    .title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #60A5FA;
+      margin-bottom: 2px;
+    }
+    .sub {
+      font-size: 11.5px;
+      color: #94A3B8;
+      margin-bottom: 12px;
+    }
+    .card {
+      background: #1E293B;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+    }
+    .status {
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .status.online { color: #4ADE80; }
+    .status.offline { color: #F87171; }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12.5px;
+    }
+    input[type="checkbox"] {
+      width: 17px;
+      height: 17px;
+      accent-color: #2563EB;
+      cursor: pointer;
+    }
+    button {
+      width: 100%;
+      padding: 8px 10px;
+      background: #2563EB;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 6px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: #1D4ED8; }
+  </style>
+</head>
+<body>
+  <div class="title">PARALLELS</div>
+  <div class="sub">Chrome İndirme Yakalayıcı</div>
+
+  <div class="card">
+    <div id="bridgeStatus" class="status offline">Kontrol ediliyor...</div>
+  </div>
+
+  <div class="card row">
+    <span>Otomatik Yakalama</span>
+    <input type="checkbox" id="toggleCapture" checked />
+  </div>
+
+  <button id="focusAppBtn">Parallels Penceresini Aç</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>

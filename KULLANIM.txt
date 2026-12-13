@@ -1,0 +1,22 @@
+PARALLELS KULLANIM KILAVUZU
+===========================
+
+1. MASAÜSTÜ UYGULAMASINI ÇALIŞTIRMA
+- Parallels.exe dosyasını çift tıklayarak açın.
+- Uygulama kurulum gerektirmez.
+- Parallels.exe dosyasını istediğiniz klasöre veya USB belleğe kopyalayabilirsiniz.
+- İndirilen dosyalar varsayılan olarak Windows İndirilenler klasörüne kaydedilir.
+
+2. GOOGLE CHROME EKLENTİSİNİ YÜKLEME
+- Google Chrome adres çubuğuna chrome://extensions yazın ve Enter tuşuna basın.
+- Sağ üst köşedeki "Geliştirici modu" anahtarını açın.
+- Sol üstteki "Paketlenmemiş öğe yükle" düğmesine tıklayın.
+- C:\Projects\Parallels\ChromeExtension klasörünü seçin.
+
+3. İNDİRME VE GÜVENLİK ÖZELLİKLERİ
+- Parallels.exe açıkken Chrome üzerindeki indirmeler otomatik yakalanır.
+- Uygulama, sadece indirme başlamadan önce tek bir onay penceresi gösterir.
+- Onay penceresi, bulunduğunuz siteyi ve dosyanın indirildiği sunucuyu karşılaştırır.
+- Kaynak site ve indirme sunucusu uyumsuz ise kırmızı uyarı kutusu görünür.
+- Onay verdikten sonra indirme 8 paralel kanal ile kesintisiz tamamlanır.
+- Hız sınırı varsayılan olarak sınırsızdır. İsterseniz üst araç çubuğundan sınır koyabilirsiniz.

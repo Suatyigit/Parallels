@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Parallels İndirme Yakalayıcı",
+  "version": "1.0.0",
+  "description": "İndirme bağlantılarını otomatik yakalar ve Parallels masaüstü uygulamasına kaynak doğrulaması ile gönderir.",
+  "permissions": [
+    "downloads",
+    "storage",
+    "tabs",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:47832/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Parallels İndirme Yakalayıcı"
+  }
+}
